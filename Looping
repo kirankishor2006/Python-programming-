@@ -1,0 +1,58 @@
+
+#printing numbers from range 0 to 6 using for loop
+for i in range(0,6):
+    print(i)
+0
+1
+2
+3
+4
+5
+#printing numbers from range 0 to 6 using while loop
+i=0
+while i<6:
+    print(i)
+    i+=1
+0
+1
+2
+3
+4
+5
+#Multiplication table of 2 using a for loop
+for i in range(1,11):
+    print("2","*",i,"=",i*2)
+2 * 1 = 2
+2 * 2 = 4
+2 * 3 = 6
+2 * 4 = 8
+2 * 5 = 10
+2 * 6 = 12
+2 * 7 = 14
+2 * 8 = 16
+2 * 9 = 18
+2 * 10 = 20
+#Reverse of a number using while loop
+n=int(input("Enter a number:"))
+s=0
+while n!=0:
+    r=n%10
+    s=s*10+r
+    n=n//10
+print("Reverse of a number:",s)
+Reverse of a number: 354
+#Printing Even numbers from 1 to 20 using for loop
+for i in range(1,21):
+    if(i%2==0):
+        print(i)
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+ 
